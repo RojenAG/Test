@@ -1,0 +1,10 @@
+{
+  "name": "Remix: MelodyBot 2",
+  "description": "A voice-activated AI music companion that creates custom tracks from your conversations.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
